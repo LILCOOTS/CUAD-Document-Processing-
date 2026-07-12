@@ -1,0 +1,18 @@
+{
+  "contract_id": "PareteumCorp_20081001_8_K_EX_99_1_2654808_EX_99_1_Hosting_Agreement",
+  "termination_clause": {
+    "present": true,
+    "text": "In case the number of frequencies or the use of the frequencies allocated to the T-Mobile Network is reduced pursuant to Regulatory Provisions the Parties shall renegotiate in good faith the commercial conditions of this Agreement in order to comply with Regulatory Provisions.",
+    "explanation": "If regulatory requirements change, parties must renegotiate agreement terms."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "The Parties agree that all aspects of the content of this Agreement shall be treated as confidential and that no information in respect of the content and/or existence of this Agreement shall be disclosed without the prior written consent of both Parties.",
+    "explanation": "Both parties must keep the agreement's contents confidential and only disclose with mutual consent."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "In no event shall either Party be liable for indirect or consequential loss or damage, including but not limited to, loss of profit, loss of sales or turnover, loss of or damage to reputation, loss of contract, loss of business, loss of anticipated savings and interest, increased operation costs, increase maintenance costs even if such loss or damage was reasonably foreseeable or if a Party had been advised by the other Party of the possibility of incurring such loss or damage.",
+    "explanation": "Neither party is liable for indirect or consequential losses."
+  }
+}

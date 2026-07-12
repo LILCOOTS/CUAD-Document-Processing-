@@ -1,0 +1,18 @@
+{
+  "contract_id": "GRIDIRONBIONUTRIENTS_INC_02_05_2020_EX_10_3_SUPPLY_AGREEMENT",
+  "termination_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "C. Confidential Information. In the course of performing their respective obligations, each party will enter into possession of information of the other party which the Parties wish to protect and deem \u201cConfidential Information.\u201d This will include all Intellectual Property, processes, pricing, and any information that is marked confidential. When the Agreement ends, each party shall return all copies of any such information to the other and take every reasonable measure to preclude its representatives from sharing or keeping such information. Failure to do so shall constitute a material breach of this Agreement with all rights and remedies available to the party whose material has been Disclosed.",
+    "explanation": "Each party must keep confidential information, including intellectual property, processes, pricing, and marked confidential info, and return it when the agreement ends."
+  },
+  "liability_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  }
+}

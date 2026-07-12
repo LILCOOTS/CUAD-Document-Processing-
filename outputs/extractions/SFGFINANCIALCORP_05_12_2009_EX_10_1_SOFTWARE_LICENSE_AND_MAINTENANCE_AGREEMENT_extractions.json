@@ -1,0 +1,18 @@
+{
+  "contract_id": "SFGFINANCIALCORP_05_12_2009_EX_10_1_SOFTWARE_LICENSE_AND_MAINTENANCE_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "In the event Licensee winds up, dissolves or otherwise ceases doing business, Licensor shall be entitled to terminate this Agreement immediately upon written notice to Licensee.",
+    "explanation": "Licensor can terminate the agreement if the Licensee goes out of business."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "i. The Licensed Technology is comprised of Licensor\u2019s trade secrets and other proprietary, confidential information;",
+    "explanation": "The licensor's technology contains confidential and proprietary information."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "UNDER NO CIRCUMSTANCE SHALL LICENSOR BE LIABLE FOR ANY ACTIONS, CLAIMS OR THE LIKE BY LICENSEE OR ANY THIRD PARTY THAT THE USE OF THE LICENSED TECHNOLOGY HAS RESULTED, RESULTS OR MAY RESULT IN ANY INFRINGEMENT, DEPRIVATION OR VIOLATION OF THE INTELLECTUAL PROPERTY, CONSTITUTIONAL, STATUTORY, CONTRACTUAL, COMMON LAW",
+    "explanation": "Limitation of liability for intellectual property infringement"
+  }
+}

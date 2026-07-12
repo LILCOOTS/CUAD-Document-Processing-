@@ -1,0 +1,18 @@
+{
+  "contract_id": "ADUROBIOTECH_INC_06_02_2020_EX_10_7_CONSULTING_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "Either party may terminate this Agreement at any time on prior written notice to the other.",
+    "explanation": "Either party can end the agreement with a written notice."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "Consultant shall keep all Confidential Information confidential, and Consultant shall not disclose, disseminate, publish, reproduce or use Confidential Information except to perform the Services.",
+    "explanation": "The consultant must maintain confidentiality of information shared by Aduro and only use it for performing services."
+  },
+  "liability_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  }
+}

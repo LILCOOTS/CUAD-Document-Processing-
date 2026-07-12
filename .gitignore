@@ -1,0 +1,40 @@
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+.env/
+
+# ── Secrets ───────────────────────────────────────────────────────────────────
+.env
+
+# ── Raw CUAD PDFs (large binary blobs — download separately via data_loader) ──
+data/raw/
+
+# ── Processed contract JSON cache ─────────────────────────────────────────────
+data/processed/
+
+# ── Large output artefacts (keep results.csv / results.json for the submission,
+#    but exclude the FAISS index and logs from tracking if large) ───────────────
+outputs/faiss_index/
+outputs/pipeline.log
+outputs/embedding_metadata.json
+
+# ── OS / editor artefacts ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/

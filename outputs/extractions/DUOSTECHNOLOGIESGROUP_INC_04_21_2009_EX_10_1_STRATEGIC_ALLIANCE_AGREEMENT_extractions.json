@@ -1,0 +1,18 @@
+{
+  "contract_id": "DUOSTECHNOLOGIESGROUP_INC_04_21_2009_EX_10_1_STRATEGIC_ALLIANCE_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "Either Party may serve Notice to the other Party to terminate this Agreement immediately in the event any material breach of a material provision of this Agreement by such other Party remains uncured 30 days in the case of a breach of a payment obligation, or 45 days for all other material breaches, after notice of such breach was received by such other Party.",
+    "explanation": "Either party can terminate the agreement immediately if the other party materially breaches their obligations."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "Neither Party shall use all or any part of the Confidential Information of the other Party for any purpose other than to perform its obligations, or the exercise of such Party\u2019s rights and licenses, under this Agreement.",
+    "explanation": "The receiving party cannot use confidential information for purposes outside of fulfilling their obligations under the agreement."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "EXCEPT IN CONNECTION WITH A BREACH BY EITHER PARTY OF SECTION 8, NEITHER PARTY WILL BE LIABLE FOR ANY SPECIAL, INDIRECT, CONSEQUENTIAL, EXEMPLARY, PUNITIVE OR INCIDENTAL DAMAGES ARISING OUT OF OR RELATED TO THIS AGREEMENT, HOWEVER CAUSED AND UNDER ANY THEORY OF LIABILITY (INCLUDING NEGLIGENCE), EVEN IF SUCH PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. ISA SHALL NOT BE LIABLE FOR ANY LOSS OF DATA, OR ANY INTERRUPTION OF OR DELAY IN PROVIDING THE SERVICES.",
+    "explanation": "Neither party is liable for special, indirect, consequential, exemplary, punitive or incidental damages unless the other party breaches Section 8."
+  }
+}

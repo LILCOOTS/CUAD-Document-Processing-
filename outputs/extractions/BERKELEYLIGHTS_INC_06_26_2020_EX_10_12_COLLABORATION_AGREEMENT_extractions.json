@@ -1,0 +1,18 @@
+{
+  "contract_id": "BERKELEYLIGHTS_INC_06_26_2020_EX_10_12_COLLABORATION_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "Ginkgo shall pay BLI for any amounts due for work performed by BLI under and in accordance with this Agreement prior to the effective date of termination to the extent that BLI cannot reasonably cancel or reallocate such work.",
+    "explanation": "Ginkgo must pay BLI for work done before termination if it can't be cancelled or reassigned."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "The Parties agree that the terms of this Agreement will be treated as Confidential Information of each Party.",
+    "explanation": "Both parties must keep the agreement's terms confidential."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "TO THE GREATEST EXTENT PERMITTED UNDER APPLICABLE LAW, IN NO EVENT WILL A PARTY\u2019S AGGREGATE LIABILITY (ABOVE AMOUNTS ACTUALLY PAID OR REIMBURSED BY SUCH PARTY\u2019S INSURER (TO THE EXTENT NOT SELF-INSURED)) FOR A CLAIM ARISING OUT OF OR RELATED TO THIS AGREEMENT UNDER ANY LEGAL OR EQUITABLE THEORY, INCLUDING BREACH OF CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, AND OTHERWISE EXCEED [***], EXCEPT THAT (A) SUCH LIMITATION SHALL NOT APPLY TO (I) A PARTY\u2019S BREACH OF ARTICLE 10 (CONFIDENTIALITY), [***], (V) A PARTY\u2019S FRAUD, GROSS NEGLIGENCE OR WILLFUL MISCONDUCT OR (VI) A PARTY\u2019S INDEMNIFICATION OBLIGATIONS UNDER ARTICLE 12 (INDEMNIFICATION\u037e INSURANCE) AND (B) SUCH LIMITATION ON LIABILITY SHALL NOT INCLUDE ANY AMOUNTS ACCRUED AND ACTUALLY OWED PURSUANT TO THE TERMS OF THIS AGREEMENT.",
+    "explanation": "Limitation on liability, excluding certain exceptions."
+  }
+}

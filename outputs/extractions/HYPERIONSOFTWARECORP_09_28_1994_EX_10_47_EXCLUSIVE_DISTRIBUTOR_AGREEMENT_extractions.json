@@ -1,0 +1,18 @@
+{
+  "contract_id": "HYPERIONSOFTWARECORP_09_28_1994_EX_10_47_EXCLUSIVE_DISTRIBUTOR_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "Either party may cancel this Agreement effective on the last day of the Initial Term, or any Renewal Term, by serving written notice of such termination on the other party at least ninety (90) days prior to the end of the Initial Term or any Renewal Term as the case may be.",
+    "explanation": "Either party can terminate the agreement with 90 days' written notice before the end of the initial term or a renewal term."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "Distributor acknowledges that in the course of dealings between the parties, Distributor may acquire information about Developer, its business activities and operations, its technical information and trade secrets, including but not limited to the Products, all of which are highly confidential and proprietary to Developer (the \"Confidential Information\").",
+    "explanation": "The distributor must keep confidential any sensitive information they receive from the developer."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "IN NO EVENT SHALL DEVELOPER BE LIABLE FOR ANY LOSS OF PROFIT OR ANY OTHER COMMERCIAL DAMAGE, INCLUDING BUT NOT LIMITED TO SPECIAL, INCIDENTAL, CONSEQUENTIAL OR OTHER INDIRECT DAMAGES UNDER ANY CAUSE OF ACTION ARISING OUT OF OR RELATING TO THIS AGREEMENT, INCLUDING, WITHOUT LIMITATION, CLAIMS ARISING FROM MALFUNCTION OR DEFECTS IN THE PRODUCTS. DEVELOPER'S MAXIMUM LIABILITY HEREUNDER IS EXPRESSLY LIMITED TO THE LESSER OF: THE AMOUNT PAID UNDER THIS AGREEMENT BY DISTRIBUTOR TO DEVELOPER WITHIN THE SIX (6) MONTH PERIOD IMMEDIATELY PRECEDING THE CAUSE GIVING RISE TO THE CLAIM\u037e OR FIVE HUNDRED THOUSAND DOLLARS ($5OO,000).",
+    "explanation": "The developer's liability is capped at $500,000 or the amount paid by the distributor within the last six months."
+  }
+}

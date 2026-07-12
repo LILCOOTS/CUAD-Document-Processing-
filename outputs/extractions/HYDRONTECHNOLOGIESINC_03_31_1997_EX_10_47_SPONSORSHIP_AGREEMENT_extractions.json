@@ -1,0 +1,18 @@
+{
+  "contract_id": "HYDRONTECHNOLOGIESINC_03_31_1997_EX_10_47_SPONSORSHIP_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "This Agreement may be terminated by the Dolphins or modified to reduce or eliminate certain promotional benefits (such as use of Marks or Sponsorship Rights), as described in Sections 2.3, 4.5 and 5.4 hereof.",
+    "explanation": "Either party can terminate the agreement with or without cause, and if so, they must adjust fees accordingly."
+  },
+  "confidentiality_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  },
+  "liability_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  }
+}

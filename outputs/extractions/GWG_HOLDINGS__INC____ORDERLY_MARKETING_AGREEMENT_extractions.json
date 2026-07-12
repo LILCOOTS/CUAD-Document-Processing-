@@ -1,0 +1,18 @@
+{
+  "contract_id": "GWG_HOLDINGS__INC____ORDERLY_MARKETING_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "Notwithstanding the foregoing, this OMA may be terminated with or without cause at any time after the Effective Date and without liability or continuing obligation by any of the Parties hereto (i) by mutual written agreement of all of the Parties; and (ii) in writing by the Trust Advisors in their sole discretion.",
+    "explanation": "Either party can terminate this agreement with or without reason, at any time after it starts, without causing further obligations."
+  },
+  "confidentiality_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "without liability or continuing obligation by any of the Parties hereto (i) by mutual written agreement of all of the Parties\u037e and (ii) in writing by the Trust Advisors in their sole discretion.",
+    "explanation": "Limitation on parties' liability for termination without cause."
+  }
+}

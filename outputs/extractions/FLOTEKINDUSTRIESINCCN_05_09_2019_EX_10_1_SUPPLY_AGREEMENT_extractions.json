@@ -1,0 +1,18 @@
+{
+  "contract_id": "FLOTEKINDUSTRIESINCCN_05_09_2019_EX_10_1_SUPPLY_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "Either Flotek or FCC may terminate the Term immediately, upon a written notice to the other such party, when one of the following events occurs:",
+    "explanation": "Either party can end the agreement with immediate effect by giving written notice if the other party materially breaches the contract terms."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "12.Confidentiality. All proprietary, technical, experimental, manufacturing, marketing and/or other information disclosed by a party hereto to the other party hereto pursuant to this Agreement are considered by the disclosing party as being highly confidential in nature. The recipient party agrees to take all reasonable precaution to prevent disclosure of such information to third parties. The recipient party shall hold in confidence any technical or business information the recipient party may learn, observe or otherwise obtain concerning the other party hereto, or of its Affiliates, incident to the recipient party\u2019s performance under the terms of this Agreement. These restrictions upon disclosure shall cease to apply as to any specific portion of said information which is or becomes available to the public generally, not due to the fault of the recipient party.",
+    "explanation": "The parties must keep confidential all proprietary and technical information shared between them during the agreement."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "FCC will defend, indemnify and hold harmless Flotek, its Affiliates, and their respective officers and employees from all claims, actions, losses, damages and expenses resulting from any injury to persons, damage to property or action by any regulatory agency, arising out of or in any way associated with the operation of the Facility or any other facility of FCC, including, without limitation, injuries to FCC\u2019s employees involved in these operations REGARDLESS OF THE NEGLIGENCE OF ANY OF THE INDEMNIFIED PARTIES.",
+    "explanation": "FCC is liable for damages and expenses resulting from personal injury or property damage caused by its facilities."
+  }
+}

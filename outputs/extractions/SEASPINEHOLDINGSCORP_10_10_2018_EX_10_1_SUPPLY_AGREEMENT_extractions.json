@@ -1,0 +1,18 @@
+{
+  "contract_id": "SEASPINEHOLDINGSCORP_10_10_2018_EX_10_1_SUPPLY_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "Upon expiration or termination of this Agreement, the Rights and all rights of either party hereunder shall immediately cease and terminate.",
+    "explanation": "Rights and obligations end upon agreement termination."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "Confidential Information means, whether disclosed in oral, written, graphic, electronic form, or other form, and whether developed by the disclosing party or by others, any confidential, non-public, proprietary information of Integra or PcoMed that is designated by the disclosing party as confidential or secret or that should reasonably be assumed by the receiving party to be confidential or secret. Confidential Information includes, without limitation:",
+    "explanation": "Definition of confidential information shared between parties."
+  },
+  "liability_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "contract_id": "OPTIMIZEDTRANSPORTATIONMANAGEMENT_INC_07_26_2000_EX_6_6_DISTRIBUTOR_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "either ITS or COMWARE shall have the right to terminate this Agreement with 30 days written notice from the other party, for any reason whatsoever.",
+    "explanation": "Either party can terminate the agreement with a 30-day written notice."
+  },
+  "confidentiality_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  },
+  "liability_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  }
+}

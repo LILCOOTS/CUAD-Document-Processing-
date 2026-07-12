@@ -1,0 +1,18 @@
+{
+  "contract_id": "XENCORINC_10_25_2013_EX_10_24_COLLABORATION_AGREEMENT__3",
+  "termination_clause": {
+    "present": true,
+    "text": "This Agreement may be terminated at once by written notice by either Party, if the other Party breaches this Agreement in any material manner and shall have failed to remedy such default within thirty (30) days after written notice thereof from the terminating Party.",
+    "explanation": "Either party can terminate the agreement immediately with a written notice if the other party has materially breached the contract and fails to correct it within 30 days."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "9.3 Controlled Technology",
+    "explanation": "Restrictions on disclosing or using controlled technology."
+  },
+  "liability_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  }
+}

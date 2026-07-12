@@ -1,0 +1,18 @@
+{
+  "contract_id": "REGANHOLDINGCORP_03_31_2008_EX_10_LICENSE_AND_HOSTING_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "Termination Assistance. Commencing upon a notice of termination under Section 6.2 or 6.3 (including notice based upon default by TAG) and continuing for a period, designated by TAG, of up to twelve (12) months thereafter, LMG shall provide to TAG the reasonable termination assistance requested by TAG to allow the LMG Services to continue without interruption or adverse effect and to facilitate the orderly transfer of the LMG Services to TAG or its designee (\u201cTermination Assistance\u201d).",
+    "explanation": "LMG must assist TAG in transitioning out of using their services, including providing information and resources for a smooth transition."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "TAG will treat the LMG Tools and Documentation with the same degree of care and confidentiality that TAG provides for similar information belonging to TAG which TAG does not wish disclosed to the public, but not less than reasonable care.",
+    "explanation": "LMG requires TAG to keep confidential information about the LMG Tools and Documentation."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "Neither party shall be liable to the other pursuant to this Agreement for any amounts representing loss of profit, loss of business or indirect, consequential, exemplary, or punitive damages of the other party.",
+    "explanation": "Limitation on liability for indirect and consequential damages."
+  }
+}

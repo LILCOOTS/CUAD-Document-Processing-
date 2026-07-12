@@ -1,0 +1,18 @@
+{
+  "contract_id": "MetLife__Inc____Remarketing_Agreement",
+  "termination_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  },
+  "confidentiality_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  },
+  "liability_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  }
+}

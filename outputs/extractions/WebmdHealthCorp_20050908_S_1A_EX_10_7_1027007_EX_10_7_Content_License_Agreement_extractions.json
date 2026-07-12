@@ -1,0 +1,18 @@
+{
+  "contract_id": "WebmdHealthCorp_20050908_S_1A_EX_10_7_1027007_EX_10_7_Content_License_Agreement",
+  "termination_clause": {
+    "present": true,
+    "text": "In addition to expiration of this Agreement as set forth in Section 3(a) hereof in the event either party fails to perform any of its material obligations hereunder, the other party may terminate this Agreement at its election after thirty (30) days written notice to the party of such breach, if such breach is not cured by the party within such thirty (30) day period.",
+    "explanation": "Either party can terminate the agreement with a 30-day written notice if the other party fails to fulfill their material obligations."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "During the term of this Agreement and for a period of two (2) years after termination hereof, neither party will use, copy, or disclose, or permit any unauthorized person access to, any of the other party\u2019s Confidential Information, except as expressly directed by such party or as permitted herein.",
+    "explanation": "Neither party can use or share confidential information for 2 years after contract ends, unless explicitly allowed."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "WEBMD'S AGGREGATE LIABILITY FOR ALL DAMAGES, LOSSES AND CAUSES OF ACTION IN ANY WAY RELATED TO THIS AGREEMENT OR THE CONTENT, WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE) OR OTHERWISE, EITHER JOINTLY OR SEVERALLY, SHALL NOT EXCEED FIFTY DOLLARS ($50).",
+    "explanation": "WebMD's total liability for damages related to this agreement or content is capped at $50."
+  }
+}

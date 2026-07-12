@@ -1,0 +1,18 @@
+{
+  "contract_id": "NETGEAR_INC_04_21_2003_EX_10_16_AMENDMENT_TO_THE_DISTRIBUTOR_AGREEMENT_BETWEEN_INGRAM_MICRO_AND_NETGEAR",
+  "termination_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  },
+  "confidentiality_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "Neither party is liable for its failure or delay to perform its obligations under the Agreement due to strikes, wars, revolutions, acts of terrorism, fires, floods, explosions, earthquakes, shortages in labor, components or materials, government regulations, or other causes beyond its control.",
+    "explanation": "Neither party is responsible for delays or failures to meet their obligations if caused by external factors beyond their control."
+  }
+}

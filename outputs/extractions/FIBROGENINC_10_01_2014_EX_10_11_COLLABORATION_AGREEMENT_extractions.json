@@ -1,0 +1,18 @@
+{
+  "contract_id": "FIBROGENINC_10_01_2014_EX_10_11_COLLABORATION_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "Subject to Section 18.7.2, Astellas may terminate this Agreement upon six (6) months notice to FG for any reason or no reason.",
+    "explanation": "Astellas can terminate the agreement with 6 months' notice for any reason."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "16.1 Confidential Information 35\n16.2 Permitted Disclosures 35\n16.3 Clinical Data 36\n16.4 Press Releases 36",
+    "explanation": "The parties agree to keep confidential information secret and only disclose it with permission, except for clinical data which can be shared in press releases."
+  },
+  "liability_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  }
+}

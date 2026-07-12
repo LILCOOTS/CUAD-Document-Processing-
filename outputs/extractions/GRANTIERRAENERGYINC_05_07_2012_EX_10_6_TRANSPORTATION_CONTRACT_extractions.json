@@ -1,0 +1,18 @@
+{
+  "contract_id": "GRANTIERRAENERGYINC_05_07_2012_EX_10_6_TRANSPORTATION_CONTRACT",
+  "termination_clause": {
+    "present": true,
+    "text": "The Contract hereof shall terminate upon expiration of the term of validity agreed.",
+    "explanation": "Contract termination due to expiration of its validity period."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "The Parties make the commitment to keep strict confidentiality and not to disclose to any person any information considered as confidential (the \u201cInformation\u201d), which has been provided through the development of the Contract hereof, and through the development of the activities inherent to ECOPETROL and/or the SENDER.",
+    "explanation": "Parties must keep confidential all information shared during contract execution."
+  },
+  "liability_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  }
+}

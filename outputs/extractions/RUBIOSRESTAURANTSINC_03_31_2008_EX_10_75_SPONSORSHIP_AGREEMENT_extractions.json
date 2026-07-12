@@ -1,0 +1,18 @@
+{
+  "contract_id": "RUBIOSRESTAURANTSINC_03_31_2008_EX_10_75_SPONSORSHIP_AGREEMENT",
+  "termination_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  },
+  "confidentiality_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "SDBF agrees to indemnify, protect, defend, and hold harmless Sponsor, its affiliates, predecessors and successors, owners, agents, partners, officials, employees and representatives (collectively, the \"Sponsor Parties\") from and against any and all actions, demands, liabilities, losses, claims, damages, costs or expenses, including without limitation court costs and attorneys' fees (collectively, the \"Claims\"), arising from the negligence or willful misconduct of SDBF or any of its affiliates, predecessors and successors, owners, agents, partners, officials, employees or representatives.",
+    "explanation": "SDBF agrees to limit its liability for damages and losses incurred by Sponsor Parties due to SDBF's negligence or intentional misconduct."
+  }
+}

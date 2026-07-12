@@ -1,0 +1,18 @@
+{
+  "contract_id": "IVILLAGEINC_03_17_1999_EX_10_16_SPONSORSHIP_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "In addition to the foregoing, if on or after January 31, 2000, either Party determines, based upon reasonable and mutually agreed upon measurable standards, that (x) the other Party has materially underperformed its obligations pursuant to this Agreement or (y) the expectations of such Party have been materially unfulfilled, such Party may terminate this Agreement upon ninety (90) days written notice to the other Party.",
+    "explanation": "Either party can terminate the agreement if the other party fails to meet their obligations or expectations."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "Confidential Information is defined as any, information, communication or data, in any form, including, but not limited to oral, written, graphic or electromagnetic forms, models or samples, which the disclosing Party desires to protect against unrestricted disclosure or use, including without limitation, business information, financial data and marketing data.",
+    "explanation": "Defines what constitutes confidential information under this agreement."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "NEITHER PARTY SHALL HAVE ANY LIABILITY HEREUNDER FOR ANY INDIRECT, SPECIAL, PUNITIVE OR CONSEQUENTIAL DAMAGES INCLUDING, WITHOUT LIMITATION, LOSS OF PROFIT OR BUSINESS OPPORTUNITIES, WHETHER OR NOT THE PARTY WAS ADVISED OF THE POSSIBILITY OF SUCH.",
+    "explanation": "Neither party is liable for indirect or consequential damages."
+  }
+}

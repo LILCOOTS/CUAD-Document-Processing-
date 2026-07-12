@@ -1,0 +1,18 @@
+{
+  "contract_id": "BLUEHILLSBANCORP_INC_05_20_2014_EX_1_1_AGENCY_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "The Agent may terminate this Agreement by giving the notice indicated below in Section 12 at any time after this Agreement becomes effective as follows:",
+    "explanation": "The Agent can terminate the contract with a specified notice period."
+  },
+  "confidentiality_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  },
+  "liability_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  }
+}

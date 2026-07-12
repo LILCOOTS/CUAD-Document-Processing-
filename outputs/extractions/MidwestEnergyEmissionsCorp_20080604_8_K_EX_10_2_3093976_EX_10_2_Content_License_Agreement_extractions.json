@@ -1,0 +1,18 @@
+{
+  "contract_id": "MidwestEnergyEmissionsCorp_20080604_8_K_EX_10_2_3093976_EX_10_2_Content_License_Agreement",
+  "termination_clause": {
+    "present": true,
+    "text": "A. This Agreement may be terminated by either party upon thirty (30) days written notice to the other in\nthe event of a breach of a material provision hereof unless, during that thirty (30) day period, the\nparty receiving the notice cures the breach.",
+    "explanation": "Either party can terminate the agreement with 30 days' written notice if the other party breaches a key term."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "The receiving party agrees that it will not disclose any Confidential Information to any third party and will not use Confidential Information of the disclosing party for any purpose other than for the performance of the rights and obligations hereunder during the term of this Agreement and for a period of three (3) years thereafter, without the prior written consent of the disclosing party.",
+    "explanation": "The receiving party must keep confidential information secret and not use it for anything else besides fulfilling their obligations under the agreement."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "LIABILITY OF CONTENT PROVIDER FOR DAMAGES HEREUNDER, WHETHER IN CONTRACT, TORT OR ANY OTHER LEGAL THEORY, IS LIMITED TO $31,200.00.",
+    "explanation": "Limits Content Provider's liability for damages to $31,200.00."
+  }
+}

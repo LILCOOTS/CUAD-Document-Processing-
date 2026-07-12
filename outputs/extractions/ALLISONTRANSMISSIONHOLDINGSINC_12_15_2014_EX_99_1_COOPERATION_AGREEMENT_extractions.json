@@ -1,0 +1,18 @@
+{
+  "contract_id": "ALLISONTRANSMISSIONHOLDINGSINC_12_15_2014_EX_99_1_COOPERATION_AGREEMENT",
+  "termination_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "the Confidentiality Agreement",
+    "explanation": "The confidentiality agreement will remain in effect even after the main contract has been terminated."
+  },
+  "liability_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  }
+}

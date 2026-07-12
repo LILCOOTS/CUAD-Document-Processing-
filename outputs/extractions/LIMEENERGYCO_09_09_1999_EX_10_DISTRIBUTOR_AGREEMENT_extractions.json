@@ -1,0 +1,18 @@
+{
+  "contract_id": "LIMEENERGYCO_09_09_1999_EX_10_DISTRIBUTOR_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "Upon the expiration or termination of this Agreement, pursuant to Section 4.1 or 4.2 hereof, the Company may, at its option to be exercised within 30 days of the date of the termination of this Agreement, and in its sole discretion, repurchase any Products in the possession of the Distributor at the net invoice price paid by the Distributor to the Company less any applicable special allowances, discounts, shipping or allowances for cooperative advertising.",
+    "explanation": "The company has the right to repurchase products from the distributor upon termination of the agreement."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "3.6. Non-Disclosure of Confidential Information. None of the parties hereto nor their associated or affiliated or affiliated companies shall during the term of this Agreement or thereafter disclose any confidential information obtained or acquired by them in connection with the Products and the business of the other, including, without limitation, trade secrets, business techniques, technical information, customer and potential customer lists, marketing data and information, prices, improvements to the Products in various stages of development, processes, or other confidential information relating to the Products or the business of the Distributor, except that either party shall be permitted to disclose (x) all or portions of such confidential information on a strictly need-to-know basis to the extent required by an order of a court of competent jurisdiction or by the order or demand of a regulatory body having jurisdiction over one or both parties and (y) any of such confidential information that is the sole property of the party making the disclosure and does not include any information owned by the other party. The Distributor shall not disclose this agreement except upon consent of Company. Confidential information shall not include information which:",
+    "explanation": "The company and distributor must keep confidential all sensitive business information, including trade secrets, customer lists, and technical data."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "Company agrees that Distributor shall not be liable or subject to reevaluation for failure to meet expectations due to any occurrence beyond Distributor's reasonable control, including, but not limited to, Acts of God, fires, floods, wars, sabotage, accidents in shipping, labor disturbances, weather conditions, governmental regulation, lack of Company performance, delay by Company, failure of Company to honor warranties or otherwise materially support the Products.",
+    "explanation": "The company agrees that the distributor will not be held liable for failing to meet expectations due to circumstances beyond their control."
+  }
+}

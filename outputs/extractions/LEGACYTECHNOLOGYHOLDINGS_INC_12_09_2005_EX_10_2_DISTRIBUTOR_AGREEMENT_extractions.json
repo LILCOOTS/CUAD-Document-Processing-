@@ -1,0 +1,18 @@
+{
+  "contract_id": "LEGACYTECHNOLOGYHOLDINGS_INC_12_09_2005_EX_10_2_DISTRIBUTOR_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "Upon the occurrence of bankruptcy of the other party, breach of confidentiality, government legislative interference, or force majeure extending beyond sixty (60) days, either party may immediately terminate the Agreement.",
+    "explanation": "Either party can end the contract if the other party goes bankrupt, breaks confidentiality, or is affected by government actions or natural disasters lasting more than 60 days."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "Neither party shall have the right to disclose the Proprietary Information to any third party without the express written consent of the disclosing party.",
+    "explanation": "The parties must keep confidential information secret and only share it with permission."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "SIERRA shall indemnify, defend and hold ENVISION harmless from any liability occasioned by a breach of warranty or a product liability claim.",
+    "explanation": "The seller (SIERRA) agrees to protect the buyer (ENVISION) from financial losses due to defects in the product or third-party claims."
+  }
+}

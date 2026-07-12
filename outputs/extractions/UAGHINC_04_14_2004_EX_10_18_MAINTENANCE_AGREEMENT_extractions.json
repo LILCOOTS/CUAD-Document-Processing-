@@ -1,0 +1,18 @@
+{
+  "contract_id": "UAGHINC_04_14_2004_EX_10_18_MAINTENANCE_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "Either party may terminate this Agreement at any time without liability by providing one hundred eighty (180) days written notice to the other party.",
+    "explanation": "Either party can end the agreement with 180 days' written notice, without being liable for anything."
+  },
+  "confidentiality_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "The Provider will obtain and maintain appropriate liability insurance in an amount of not less than $1,000,000 combined single limit for accidents or occurrences which cause bodily injury, death or property damage related to the performance of the Services.",
+    "explanation": "The provider must have at least $1,000,000 worth of liability insurance to cover damages caused by their services."
+  }
+}

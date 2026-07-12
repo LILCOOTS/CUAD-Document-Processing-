@@ -1,0 +1,18 @@
+{
+  "contract_id": "RareElementResourcesLtd_20171019_SC_13D_EX_99_4_10897534_EX_99_4_Intellectual_Property_Agreement",
+  "termination_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "Investor will not disclose to Third Parties any unpublished Technical Information furnished by Company to Investor during the term of this IP Agreement, or any time thereafter\u037e provided, however, that disclosure may be made of any such Technical Information at any time (i) with the prior written consent of Company, (ii) to Affiliates of Investor, (iii) to Third Parties, in confidence, if and when the Option is exercised before the expiration of the Option Period, (iv) after such Technical Information has become public through no fault of Investor, (v) if such Technical Information is received from a third person who had a right to disclose it, (vi) if Investor can show such Technical Information was independently developed without access to any such Technical Information, or (vii) if Investor can demonstrate such Technical Information was in its rightful possession free of any obligation of confidentiality prior to its first receipt from Company.",
+    "explanation": "Confidentiality clause restricting the disclosure of unpublished technical information by the investor."
+  },
+  "liability_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "contract_id": "NakedBrandGroupInc_20150731_POS_AM__on_S_1__EX_10_75_9196027_EX_10_75_Endorsement_Agreement",
+  "termination_clause": {
+    "present": true,
+    "text": "A. Naked shall have the right to terminate this Agreement upon ten (10) days prior written notice to Wade in the event Wade fails to perform the Wade Services or breaches any other covenant or agreement set forth herein (including the essence of this Agreement), and fails to cure same (if curable) within seven (7) days of receipt of written notice.",
+    "explanation": "Either party can terminate the contract if the other fails to meet their obligations."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "Wade will execute a non-disclosure and confidentiality agreement in a form mutually acceptable to each of Wade and Naked.",
+    "explanation": "The parties agree that Wade must sign a separate agreement to keep confidential information secret."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "Naked shall be solely responsible for all liability arising out of production, distribution and sale of its product.",
+    "explanation": "The company Naked is fully liable for any damages or losses resulting from their products."
+  }
+}

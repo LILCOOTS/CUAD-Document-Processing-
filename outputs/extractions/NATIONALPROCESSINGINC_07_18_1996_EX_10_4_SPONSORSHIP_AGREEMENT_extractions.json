@@ -1,0 +1,18 @@
+{
+  "contract_id": "NATIONALPROCESSINGINC_07_18_1996_EX_10_4_SPONSORSHIP_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "If NPC does not request any Compliance Modifications or the parties cannot agree upon the terms of any Compliance Modifications, then either party may terminate this Agreement upon prior written notice to the other party effective at the later of: (a) the deadline imposed by Visa or MasterCard for complying with any such rule, regulation, official interpretation or contract requirement or (b) 120 days after actual notice to NPC of such rule, regulation, interpretation or contract requirement.",
+    "explanation": "Either party can terminate the agreement if they cannot agree on modifications to comply with new rules or regulations."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "ARTICLE VIII - CONFIDENTIALITY\n-----------------------------8.1 CONFIDENTIALITY. In performing this Agreement, each party will have access to confidential information of the other. Each party agrees to hold in confidence and to instruct its employees and agents to hold in confidence all information and materials, in whatever form, reasonably designated as confidential by the party requesting confidentiality.",
+    "explanation": "Each party must keep confidential information secret and not share it with anyone."
+  },
+  "liability_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  }
+}

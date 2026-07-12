@@ -1,0 +1,18 @@
+{
+  "contract_id": "AlliedEsportsEntertainmentInc_20190815_8_K_EX_10_19_11788293_EX_10_19_Content_License_Agreement",
+  "termination_clause": {
+    "present": true,
+    "text": "Each party shall have the right at any time to terminate this Agreement without prejudice to any rights which it may have, whether pursuant to the provisions of this Agreement or otherwise in law or in equity or otherwise, upon the occurrence of any one or more of the following events:",
+    "explanation": "Either party can end the agreement at any time for any reason."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "8. CONFIDENTIALITY. The parties acknowledge and agree that the subject matter of this Agreement constitutes \u201cBusiness Purpose\u201d and\nthis Agreement and any Exhibits hereunder are \u201cConfidential Information\u201d of the parties as defined as \u201cInformation\u201d in the Non-Disclosure Agreement between the parties dated August 24, 2017, and accordingly the restrictions relating to confidentiality and use\nthereof provided in the Non-Disclosure Agreement apply to any party\u2019s Confidential Information disclosed pursuant to this Agreement. In\nthe event of a conflict between the Non-Disclosure Agreement and this Agreement, the terms of this Agreement will govern.",
+    "explanation": "The parties agree to keep confidential information shared under this agreement secret."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "IN NO EVENT SHALL EITHER PARTY OR ITS OFFICERS, DIRECTORS, OR EMPLOYEES BE LIABLE TO THE OTHER PARTY IN CONNECTION WITH THE SUBJECT MATTER HEREOF, FOR ANY SPECIAL, INDIRECT, CONSEQUENTIAL OR PUNITIVE DAMAGES OF ANY KIND, LOST PROFITS OR LOST REVENUE, WHETHER ARISING IN CONTRACT, TORT, NEGLIGENCE, STATUTE, OR OTHERWISE, EVEN IF ADVISED OF THE POSSIBILITY THEREOF.",
+    "explanation": "Neither party is liable for special, indirect, consequential or punitive damages unless caused by gross negligence, willful misconduct or fraud."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "contract_id": "GarrettMotionInc_20181001_8_K_EX_2_4_11364532_EX_2_4_Intellectual_Property_Agreement",
+  "termination_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "Section 6.01. Confidentiality. All Trade Secrets and other confidential information of a Party disclosed to the other Party under this Agreement (including the Honeywell Content) shall be deemed confidential and proprietary information of the disclosing Party, shall be subject to the provisions of Section 7.09 of the Separation Agreement and may be used by the receiving Party for the express purpose of effecting the licenses granted herein.",
+    "explanation": "The party receiving confidential information must keep it secret and only use it for the specific purpose of granting licenses."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "None of Honeywell, SpinCo or any other member of either Group shall in any event have any Liability to the other or to any other member of the other\u2019s Group under this Agreement for any indirect, special, punitive or consequential damages, whether or not caused by or resulting from negligence or breach of obligations hereunder and whether or not informed of the possibility of the existence of such damages.",
+    "explanation": "Neither party is liable for indirect, special, punitive, or consequential damages."
+  }
+}

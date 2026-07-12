@@ -1,0 +1,18 @@
+{
+  "contract_id": "InnerscopeHearingTechnologiesInc_20181109_8_K_EX_10_6_11419704_EX_10_6_Distributor_Agreement",
+  "termination_clause": {
+    "present": true,
+    "text": "Either party may terminate this Agreement in the event of a material breach by the other party, provided the breaching party is first given reasonably detailed, written notice of the breach.",
+    "explanation": "Either party can end the contract if the other party fails to meet their obligations."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "b. Distributor will not copy, reproduce, disclose, disseminate or provide any confidential information to any third party, without the prior written consent of Erchonia.",
+    "explanation": "The distributor must keep confidential information secret and only share it with Erchonia's permission."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "10 (Warranty; Limitation of Liability)",
+    "explanation": "Establishes a limitation on Erchonia's liability for warranty claims."
+  }
+}

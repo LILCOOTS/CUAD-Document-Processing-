@@ -1,0 +1,18 @@
+{
+  "contract_id": "GluMobileInc_20070319_S_1A_EX_10_09_436630_EX_10_09_Content_License_Agreement1",
+  "termination_clause": {
+    "present": true,
+    "text": "If Licensee transfers, sells or distributes to any unauthorized third party any artwork, voice clips, or other Fox proprietary materials related to the Property including but not limited to Marketing Materials, then Fox may terminate this Agreement forthwith on written notice without any cure period.",
+    "explanation": "Fox can immediately terminate the agreement if the licensee shares proprietary materials with unauthorized parties."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "Each party agrees to use reasonable efforts, and at least the same care that it uses to protect its own confidential information of like importance, to prevent unauthorized dissemination and disclosure of the other party\u2019s confidential information",
+    "explanation": "Both parties must keep each other's confidential information secret."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "THE PROVISIONS OF THIS PARAGRAPH 14 SET FORTH EACH PARTY\u2019S SOLE AND EXCLUSIVE OBLIGATIONS AND REMEDIES WITH RESPECT TO THIRD PARTY CLAIMS OF INFRINGEMENT OR MISAPPROPRIATION OF INTELLECTUAL PROPERTY RIGHTS OF ANY KIND UNLESS OTHERWISE STIPULATED BY JUDICIAL ORDER.",
+    "explanation": "This clause limits the parties' liability to third-party intellectual property claims, making it their sole and exclusive remedy."
+  }
+}

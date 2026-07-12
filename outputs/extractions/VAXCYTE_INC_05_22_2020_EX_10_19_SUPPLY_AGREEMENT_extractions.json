@@ -1,0 +1,18 @@
+{
+  "contract_id": "VAXCYTE_INC_05_22_2020_EX_10_19_SUPPLY_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "ARTICLE 10\nTERM AND TERMINATION",
+    "explanation": "Defines the term and conditions for terminating the supply agreement."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "ARTICLE 8\nCONFIDENTIALITY\n8.1 Article 10 of the License Agreement (Confidentiality) is hereby incorporated into this Supply Agreement by reference.",
+    "explanation": "Sutro and SutroVax agree to keep confidential all information shared between them, as defined in Article 10 of the License Agreement."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, (A) NEITHER PARTY SHALL BE LIABLE TO THE OTHER PARTY FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL OR PUNITIVE DAMAGES, WHETHER LIABILITY IS ASSERTED IN CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, OR ANY OTHER THEORY OR FORM OF ACTION, EVEN IF SUCH PARTY HAS BEEN ADVISED OF THE POSSIBILITY THEREOF\u037e AND (B) EACH PARTY\u2019S TOTAL LIABILITY TO THE OTHER PARTY UNDER THIS SUPPLY AGREEMENT SHALL NOT EXCEED [***].",
+    "explanation": "Neither party is liable for indirect or consequential damages beyond a certain limit."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "contract_id": "EUROPEANMICROHOLDINGSINC_03_06_1998_EX_10_6_DISTRIBUTOR_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "for convenience whether or not extended beyond the Initial Term, provided Distributor gives WGT thirty (30) days' advance written notice and, within such thirty (30) day period, Distributor pays to WGT a lump-sum payment equal to fifty (50%) of the unpaid balance of cumulative Guaranteed Minimum Purchase amounts.",
+    "explanation": "Either party can terminate the agreement for convenience with 30 days' notice and a payment equal to 50% of outstanding purchase commitments."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "Any information received by Distributor in performance of this Agreement relating to the business affairs, customers, markets, finances, methods, Product, technology, trade secrets or proprietary rights of WGT will be treated as confidential and proprietary information of WGT.",
+    "explanation": "Distributor must keep confidential any sensitive information about WGT's business."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "It is the express intent and agreement of the parties that neither will be liable to the other for damages, except as expressly set forth in paragraphs 5.3 and 5.5(c), or otherwise by reason of the expiration or termination of the Term as provided for herein.",
+    "explanation": "Neither party is liable for damages due to contract expiration or termination."
+  }
+}

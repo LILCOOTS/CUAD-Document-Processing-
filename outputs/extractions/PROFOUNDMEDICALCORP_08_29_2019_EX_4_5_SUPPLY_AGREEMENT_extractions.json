@@ -1,0 +1,18 @@
+{
+  "contract_id": "PROFOUNDMEDICALCORP_08_29_2019_EX_4_5_SUPPLY_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "Customer, in its sole discretion, may terminate this Agreement, without cause, by providing six (6) months prior written notice to Philips.",
+    "explanation": "Either party can end the agreement with 6 months' notice."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "Each Party agrees to keep the other Party\u2019s (and its Affiliates) Confidential Information confidential and not to reproduce or disclose such Confidential Information to any third party, or to use it for any purpose other purpose than for the purposes of this Agreement.",
+    "explanation": "The receiving party must keep the disclosing party's confidential information secret and only use it for the agreement's purposes."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "The limitations and exclusions set forth above in this clause 10 shall apply to the fullest extent permitted by applicable Law.",
+    "explanation": "Limits liability to the maximum allowed by law."
+  }
+}

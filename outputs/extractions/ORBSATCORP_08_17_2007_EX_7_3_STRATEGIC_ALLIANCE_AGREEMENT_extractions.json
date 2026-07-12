@@ -1,0 +1,18 @@
+{
+  "contract_id": "ORBSATCORP_08_17_2007_EX_7_3_STRATEGIC_ALLIANCE_AGREEMENT",
+  "termination_clause": {
+    "present": true,
+    "text": "Either party may terminate this Agreement at any time with 30 days written notice.",
+    "explanation": "Either party can end the agreement by giving 30 days' written notice."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "Until termination of the engagement, AVDU will notify UTK promptly of the occurrence of any event, which might materially affect the condition (financial or otherwise), or prospects of AVDU.",
+    "explanation": "AVDU must inform UTK about any significant changes to its financial situation or business prospects."
+  },
+  "liability_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "contract_id": "LiquidmetalTechnologiesInc_20200205_8_K_EX_10_1_11968198_EX_10_1_Development_Agreement",
+  "termination_clause": {
+    "present": true,
+    "text": "Either Party may terminate this Agreement for any reason upon providing 180 days prior written notice to the other Party prior to the expiration of the then-current term or unless sooner terminated in accordance with the terms of this Agreement.",
+    "explanation": "Either party can end the agreement with 6 months' notice, except if terminated earlier according to contract rules."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "9. CONFIDENTIALITY.\n9.1 Certain Definitions. For purposes hereof, \u201cConfidential Information\u201d shall mean any and all commercial, technical, financial,\nproprietary, and other information relating to a Discloser, its Affiliates, and their respective business operations, including,\nbut not limited to, samples, data, technical information, know-how, formulas, ideas, inventions, discoveries, patents, patent\napplications, Intellectual Property, product development plans, demonstrations, business and financial information,\napplications and designs, and all manifestations or embodiments relating to the foregoing and all improvements made thereto,\nin whatever form provided, whether oral, written, visual, machine-readable, electronic, or otherwise. \u201cConfidential\nInformation\u201d also includes any information described above which a Discloser obtains from a third party and which the\nDiscloser treats as proprietary or designates as confidential, whether or not owned or developed by the Discloser.\n\u201cDiscloser\u201d shall mean the Party that is disclosing Confidential Information under this Agreement, regardless of whether",
+    "explanation": "Definition of Confidential Information and obligations to maintain confidentiality."
+  },
+  "liability_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  }
+}

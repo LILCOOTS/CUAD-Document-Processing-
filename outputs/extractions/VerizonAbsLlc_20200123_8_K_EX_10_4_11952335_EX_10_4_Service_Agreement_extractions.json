@@ -1,0 +1,18 @@
+{
+  "contract_id": "VerizonAbsLlc_20200123_8_K_EX_10_4_11952335_EX_10_4_Service_Agreement",
+  "termination_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "The details and/or existence of any unfulfilled reacquisition or acquisition request, any informal meetings, mediations or arbitration proceedings conducted under this Section 11.2, including all offers, promises, conduct and statements, whether oral or written, made in the course of the parties\u2019 attempt to informally resolve an unfulfilled reacquisition or acquisition request, and any discovery taken in connection with any arbitration, will be confidential, privileged and inadmissible for any purpose, including impeachment, in any mediation, arbitration or litigation, or other proceeding (including any proceeding under this Section 11.2). This information will be kept strictly confidential and will not be disclosed or discussed with any third party (excluding a party\u2019s attorneys, experts, accountants and other agents and representatives, as reasonably required in connection with any resolution procedure under this Section 11.2), except as otherwise required by law, regulatory requirement or court order.",
+    "explanation": "Confidentiality clause for mediation and arbitration proceedings."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "All other liability is expressly waived and released as a condition of, and consideration for, the execution of this Agreement by the Servicer or the Marketing Agent, as applicable.",
+    "explanation": "The parties limit each other's liability to only specific obligations under the agreement."
+  }
+}

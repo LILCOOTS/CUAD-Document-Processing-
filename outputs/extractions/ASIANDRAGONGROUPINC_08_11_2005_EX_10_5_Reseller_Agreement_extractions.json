@@ -1,0 +1,18 @@
+{
+  "contract_id": "ASIANDRAGONGROUPINC_08_11_2005_EX_10_5_Reseller_Agreement",
+  "termination_clause": {
+    "present": true,
+    "text": "Thereafter, this agreement will renew automatically from year to year unless cancelled in writing by either Party giving the other written notice of such cancellation a minimum of 60 days before the end of the then current term.",
+    "explanation": "The contract can be terminated for convenience with 60 days' written notice."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "\u201cConfidential Information\u201d means all information which one of the Parties will have access to or come into possession of which is confidential and proprietary to the other Party and which is either declared to be confidential or which the receiving Party should know, acting reasonably, is confidential or proprietary in nature and includes, but is not limited to, the terms and pricing for the Products and Services, all information contained on or accessible through the Partner Portal, as defined hereafter, any information disclosed by any third party which the third party is obligated to treat as confidential or proprietary to one of the Parties hereto, trade secrets, know-how, processes, standards, product specifications, marketing plans and techniques, cost and financial pricing figures, all client or customer information (including without limitation their names, financial information, address or telephone number), all systems software applications, all software/systems source and object code, data, documentation, program files, flow charts, and all operational procedures.",
+    "explanation": "The parties agree to keep confidential any sensitive information shared between them."
+  },
+  "liability_clause": {
+    "present": true,
+    "text": "Galaxy\u2019s liability in any matter related to Product shall be limited to the purchase price paid by Telnet for the Product with respect to which such liability relates\u037e",
+    "explanation": "Caps Galaxy's product-related liability at the purchase price."
+  }
+}

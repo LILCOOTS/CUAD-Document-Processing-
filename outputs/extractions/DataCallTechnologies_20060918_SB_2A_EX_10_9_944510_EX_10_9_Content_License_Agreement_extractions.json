@@ -1,0 +1,18 @@
+{
+  "contract_id": "DataCallTechnologies_20060918_SB_2A_EX_10_9_944510_EX_10_9_Content_License_Agreement",
+  "termination_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  },
+  "confidentiality_clause": {
+    "present": true,
+    "text": "Each Party shall keep in confidence all material and information, including without limitation Content, received from the other Party and marked as confidential or which should be understood to be confidential, and may not use such material or information for any other purposes than those set forth in this Agreement.",
+    "explanation": "Both parties must keep confidential any sensitive information shared between them."
+  },
+  "liability_clause": {
+    "present": false,
+    "text": "",
+    "explanation": "Not found."
+  }
+}

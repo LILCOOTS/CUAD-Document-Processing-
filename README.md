@@ -9,6 +9,7 @@ This repository contains a robust data pipeline that extracts and summarizes spe
 2. **Confidentiality Clauses** (e.g., Non-Disparagement, Non-Transferable License)
 3. **Liability Clauses** (e.g., Cap on Liability, Uncapped Liability)
 
+
 It employs a chunk-based retrieval and extraction approach (to bypass context window limits), validates the LLM outputs using Pydantic, and summarizes the extracted information while strictly adhering to word count constraints.
 
 ## High-Level Architecture

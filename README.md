@@ -4,6 +4,7 @@
 ## Overview
 This repository contains a robust data pipeline that extracts and summarizes specific legal clauses from the CUAD (Contract Understanding Atticus Dataset) using Large Language Models (LLMs). The system is designed to identify and extract three core types of clauses:
 
+
 1. **Termination Clauses** (e.g., Termination for Convenience, Renewal Terms)
 2. **Confidentiality Clauses** (e.g., Non-Disparagement, Non-Transferable License)
 3. **Liability Clauses** (e.g., Cap on Liability, Uncapped Liability)

@@ -1,5 +1,6 @@
 # CUAD Contract Clause Extraction & Summarization Pipeline
 
+
 ## Overview
 This repository contains a robust data pipeline that extracts and summarizes specific legal clauses from the CUAD (Contract Understanding Atticus Dataset) using Large Language Models (LLMs). The system is designed to identify and extract three core types of clauses:
 
